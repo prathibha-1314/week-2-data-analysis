@@ -1,0 +1,3 @@
+order_id,customer_name,order_date,category,sub_category,product_name,quantity,unit_price,total_price,region
+1000,Caleb Davis,2025-01-31,Clothing,Jeans,Jeans Try,2,1197,2394,West
+1001,Misty Herrera,2025-05-05,Clothing,Jeans,Jeans New,9,1509,13581,South
